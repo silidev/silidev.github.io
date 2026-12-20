@@ -6,6 +6,7 @@
   <title>silidev — Open-Source Tools for Antigravity, Windows, Git &amp; Obsidian</title>
   <meta name="description" content="Curated open-source tools, plugins, and utilities by Helge Kosuch (silidev) for Google Antigravity, Windows 10, Git, Obsidian, and the web." />
   <link rel="canonical" href="https://silidev.github.io/" />
+  <link rel="alternate" type="text/markdown" href="https://silidev.github.io/llms.txt" title="LLM-friendly tools catalog" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://silidev.github.io/" />
   <meta property="og:title" content="silidev — Open-Source Tools &amp; Plugins" />
@@ -16,29 +17,447 @@
   <meta name="twitter:title" content="silidev — Open-Source Tools &amp; Plugins" />
   <meta name="twitter:description" content="Practical open-source tools for Google Antigravity, Windows 10, Git, Obsidian, and accessible reading PWAs." />
   <link rel="stylesheet" href="styles.css" />
+  <!-- JSONLD_START -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "name": "Helge Kosuch",
-        "alternateName": "silidev",
-        "url": "https://silidev.github.io/",
-        "sameAs": [
-          "https://github.com/silidev",
-          "https://x.com/silidev"
-        ]
-      },
-      {
-        "@type": "ItemList",
-        "name": "silidev Open-Source Tools",
-        "url": "https://silidev.github.io/",
-        "numberOfItems": 23
-      }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Helge Kosuch",
+      "alternateName": "silidev",
+      "url": "https://silidev.github.io/",
+      "sameAs": [
+        "https://github.com/silidev",
+        "https://x.com/silidev"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "silidev Open-Source Tools",
+      "url": "https://silidev.github.io/",
+      "numberOfItems": 23,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agyTools",
+            "description": "Curated index of published open-source tools, hooks, and plugins for Google Antigravity.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agyTools",
+            "codeRepository": "https://github.com/silidev/agyTools",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agy-model-switch",
+            "description": "One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agy-model-switch",
+            "codeRepository": "https://github.com/silidev/agy-model-switch",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "model-duel",
+            "description": "Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/model-duel",
+            "codeRepository": "https://github.com/silidev/model-duel",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "antigravity-quota-hook",
+            "description": "PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/antigravity-quota-hook",
+            "codeRepository": "https://github.com/silidev/antigravity-quota-hook",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "antigravity-GUI-viewer",
+            "description": "Antigravity plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\\Default.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/antigravity-GUI-viewer",
+            "codeRepository": "https://github.com/silidev/antigravity-GUI-viewer",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agyIdleTasks",
+            "description": "Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agyIdleTasks",
+            "codeRepository": "https://github.com/silidev/agyIdleTasks",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agySleepPC",
+            "description": "Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agySleepPC",
+            "codeRepository": "https://github.com/silidev/agySleepPC",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agy-notif-tray",
+            "description": "Lightweight Windows system tray toggle (Auto / On / Off) for Antigravity desktop toast notifications.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agy-notif-tray",
+            "codeRepository": "https://github.com/silidev/agy-notif-tray",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "AdminGate",
+            "description": "Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/AdminGate",
+            "codeRepository": "https://github.com/silidev/AdminGate",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "agy-rules-quota-monitor",
+            "description": "Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts.",
+            "applicationCategory": "Antigravity",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/agy-rules-quota-monitor",
+            "codeRepository": "https://github.com/silidev/agy-rules-quota-monitor",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "TrayIconsMenu",
+            "description": "Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/TrayIconsMenu",
+            "codeRepository": "https://github.com/silidev/TrayIconsMenu",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "taskbar-app-memory-win10",
+            "description": "Windhawk mod for Windows 10 that remembers taskbar button positions of apps and individual windows across restarts.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/taskbar-app-memory-win10",
+            "codeRepository": "https://github.com/silidev/taskbar-app-memory-win10",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "notif-sidebar",
+            "description": "Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/notif-sidebar",
+            "codeRepository": "https://github.com/silidev/notif-sidebar",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "IdleAlert",
+            "description": "Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/IdleAlert",
+            "codeRepository": "https://github.com/silidev/IdleAlert",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "QuickAccessSort",
+            "description": "Sort pinned directories in Windows Explorer Quick Access alphabetically.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/QuickAccessSort",
+            "codeRepository": "https://github.com/silidev/QuickAccessSort",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "AutoADB-plus",
+            "description": "PowerShell 7 AutoADB + scrcpy wrapper that wakes, unlocks, and streams console output on Android USB connect.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/AutoADB-plus",
+            "codeRepository": "https://github.com/silidev/AutoADB-plus",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "scrcpy-wifi-safe",
+            "description": "Fail-safe PowerShell wrapper for scrcpy with Android 11+ dynamic wireless debugging port discovery.",
+            "applicationCategory": "Windows",
+            "operatingSystem": "Windows 10",
+            "url": "https://github.com/silidev/scrcpy-wifi-safe",
+            "codeRepository": "https://github.com/silidev/scrcpy-wifi-safe",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "git-real-deletions",
+            "description": "Spot what was truly deleted in Git diffs by filtering out cross-file moves, additions, context, and optional repo duplicates.",
+            "applicationCategory": "Dev & Git",
+            "operatingSystem": "Cross-platform",
+            "url": "https://github.com/silidev/git-real-deletions",
+            "codeRepository": "https://github.com/silidev/git-real-deletions",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "obsidian-id-from-title",
+            "description": "Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title.",
+            "applicationCategory": "Obsidian",
+            "operatingSystem": "Cross-platform",
+            "url": "https://github.com/silidev/obsidian-id-from-title",
+            "codeRepository": "https://github.com/silidev/obsidian-id-from-title",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "obsidian-move-to-subfolder",
+            "description": "Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename.",
+            "applicationCategory": "Obsidian",
+            "operatingSystem": "Cross-platform",
+            "url": "https://github.com/silidev/obsidian-move-to-subfolder",
+            "codeRepository": "https://github.com/silidev/obsidian-move-to-subfolder",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "obsididan-move-to-linking-file",
+            "description": "Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists.",
+            "applicationCategory": "Obsidian",
+            "operatingSystem": "Cross-platform",
+            "url": "https://github.com/silidev/obsididan-move-to-linking-file",
+            "codeRepository": "https://github.com/silidev/obsididan-move-to-linking-file",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "SlowRead",
+            "description": "Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping.",
+            "applicationCategory": "Web Apps",
+            "operatingSystem": "Web",
+            "url": "https://silidev.github.io/SlowRead/",
+            "codeRepository": "https://github.com/silidev/SlowRead",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "repeatReader",
+            "description": "Mobile-first PWA that loops one sentence at a time via the Web Speech API until you advance.",
+            "applicationCategory": "Web Apps",
+            "operatingSystem": "Web",
+            "url": "https://github.com/silidev/repeatReader",
+            "codeRepository": "https://github.com/silidev/repeatReader",
+            "author": {
+              "@type": "Person",
+              "name": "Helge Kosuch",
+              "alternateName": "silidev"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
+  <!-- JSONLD_END -->
 </head>
 <body>
   <header class="site-header">
@@ -71,8 +490,447 @@
       </div>
     </section>
 
-    <p id="result-count" class="result-count" aria-live="polite"></p>
-    <section id="tools-grid" class="grid" aria-label="Tools catalog"></section>
+    <p id="result-count" class="result-count" aria-live="polite">Showing 23 of 23 tools</p>
+    <section id="tools-grid" class="grid" aria-label="Tools catalog"><!-- TOOLS_GRID_START -->
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agyTools</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Curated index of published open-source tools, hooks, and plugins for Google Antigravity.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Index</span>
+            <span class="tag">Antigravity</span>
+            <span class="tag">Plugins</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agyTools" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agy-model-switch</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">AutoHotkey v2</span>
+            <span class="tag">Windows</span>
+            <span class="tag">UI Automation</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agy-model-switch" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">model-duel</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">MCP App</span>
+            <span class="tag">Evaluation</span>
+            <span class="tag">Benchmark</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/model-duel" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">antigravity-quota-hook</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Hook</span>
+            <span class="tag">Quota</span>
+            <span class="tag">Metrics</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/antigravity-quota-hook" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">antigravity-GUI-viewer</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Antigravity plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\Default.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows</span>
+            <span class="tag">Desktops</span>
+            <span class="tag">GUI</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/antigravity-GUI-viewer" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agyIdleTasks</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Automation</span>
+            <span class="tag">Task Scheduler</span>
+            <span class="tag">Idle</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agyIdleTasks" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agySleepPC</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Power</span>
+            <span class="tag">Tray</span>
+            <span class="tag">LAN</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agySleepPC" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agy-notif-tray</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Lightweight Windows system tray toggle (Auto / On / Off) for Antigravity desktop toast notifications.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows</span>
+            <span class="tag">Tray</span>
+            <span class="tag">Notifications</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agy-notif-tray" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">AdminGate</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows</span>
+            <span class="tag">Elevation</span>
+            <span class="tag">Audit Log</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/AdminGate" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">agy-rules-quota-monitor</h2>
+            <span class="badge badge-antigravity">Antigravity</span>
+          </div>
+          <p class="card-desc">Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Quota</span>
+            <span class="tag">Monitoring</span>
+            <span class="tag">PowerShell</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/agy-rules-quota-monitor" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">TrayIconsMenu</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows 10</span>
+            <span class="tag">System Tray</span>
+            <span class="tag">Launcher</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/TrayIconsMenu" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">taskbar-app-memory-win10</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Windhawk mod for Windows 10 that remembers taskbar button positions of apps and individual windows across restarts.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windhawk</span>
+            <span class="tag">Windows 10</span>
+            <span class="tag">Taskbar</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/taskbar-app-memory-win10" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">notif-sidebar</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">AppBar</span>
+            <span class="tag">Notifications</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/notif-sidebar" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">IdleAlert</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows</span>
+            <span class="tag">System Tray</span>
+            <span class="tag">Monitoring</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/IdleAlert" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">QuickAccessSort</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Sort pinned directories in Windows Explorer Quick Access alphabetically.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Windows Explorer</span>
+            <span class="tag">Quick Access</span>
+            <span class="tag">Utility</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/QuickAccessSort" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">AutoADB-plus</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">PowerShell 7 AutoADB + scrcpy wrapper that wakes, unlocks, and streams console output on Android USB connect.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">PowerShell</span>
+            <span class="tag">ADB</span>
+            <span class="tag">scrcpy</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/AutoADB-plus" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">scrcpy-wifi-safe</h2>
+            <span class="badge badge-windows">Windows</span>
+          </div>
+          <p class="card-desc">Fail-safe PowerShell wrapper for scrcpy with Android 11+ dynamic wireless debugging port discovery.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">PowerShell</span>
+            <span class="tag">Android</span>
+            <span class="tag">scrcpy</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/scrcpy-wifi-safe" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">git-real-deletions</h2>
+            <span class="badge badge-dev">Dev &amp; Git</span>
+          </div>
+          <p class="card-desc">Spot what was truly deleted in Git diffs by filtering out cross-file moves, additions, context, and optional repo duplicates.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">CLI</span>
+            <span class="tag">Diff</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/git-real-deletions" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">obsidian-id-from-title</h2>
+            <span class="badge badge-obsidian">Obsidian</span>
+          </div>
+          <p class="card-desc">Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Obsidian</span>
+            <span class="tag">Frontmatter</span>
+            <span class="tag">Plugin</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/obsidian-id-from-title" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">obsidian-move-to-subfolder</h2>
+            <span class="badge badge-obsidian">Obsidian</span>
+          </div>
+          <p class="card-desc">Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Obsidian</span>
+            <span class="tag">Files</span>
+            <span class="tag">Plugin</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/obsidian-move-to-subfolder" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">obsididan-move-to-linking-file</h2>
+            <span class="badge badge-obsidian">Obsidian</span>
+          </div>
+          <p class="card-desc">Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">Obsidian</span>
+            <span class="tag">Backlinks</span>
+            <span class="tag">Plugin</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/obsididan-move-to-linking-file" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">SlowRead</h2>
+            <span class="badge badge-web">Web Apps</span>
+          </div>
+          <p class="card-desc">Calm RSVP reading PWA for kids, beginner readers &amp; dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">PWA</span>
+            <span class="tag">Accessibility</span>
+            <span class="tag">Dyslexia</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/SlowRead" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://silidev.github.io/SlowRead/" target="_blank" rel="noopener">Live Demo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h2 class="card-title">repeatReader</h2>
+            <span class="badge badge-web">Web Apps</span>
+          </div>
+          <p class="card-desc">Mobile-first PWA that loops one sentence at a time via the Web Speech API until you advance.</p>
+        </div>
+        <div>
+          <div class="tags">
+            <span class="tag">PWA</span>
+            <span class="tag">Web Speech API</span>
+            <span class="tag">Reading</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/silidev/repeatReader" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+    <!-- TOOLS_GRID_END --></section>
   </main>
 
   <footer class="site-footer">
@@ -81,6 +939,7 @@
       <nav class="footer-links" aria-label="Footer links">
         <a href="https://github.com/silidev/agyTools" target="_blank" rel="noopener">agyTools Index</a>
         <a href="https://silidev.github.io/SlowRead/" target="_blank" rel="noopener">SlowRead App</a>
+        <a href="llms.txt">llms.txt</a>
         <a href="https://x.com/silidev" target="_blank" rel="noopener">X (@silidev)</a>
       </nav>
     </div>
