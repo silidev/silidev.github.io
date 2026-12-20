@@ -16,6 +16,8 @@
   - Scheduled Task `\Silidev-UsageTracker-Daily` (registered via `scripts\Register-UsageTrackerTask.ps1`) runs daily at `18:30`.
 - **Tests:** `pwsh -NoProfile -File .\tests\Test-CatalogAndTracker.ps1` and `python -m unittest tests/test_blog_build.py`.
 - **Blog (`blog/`):**
+  - **3-Letter Code:** `BLG` (separate from catalog code `SIO` for blog-specific conversations).
+  - **Language:** Everything published in `blog/` MUST be strictly in English (no separate German version; browsers handle translation). Only proper names (e.g., *Digitale Optimisten*) or helpful search terms (e.g., `Legasthenie / LRS`) may appear inline.
   - Source posts live in `blog/posts/YYYY-MM-DD-slug.md`; template in `blog/TEMPLATE.md`.
   - **Editorial guidelines (permanent, publishable):** `blog/EDITORIAL.md` (rendered to `blog/editorial.html`).
     - Default view **`Highlights`** (`type: major`) shows only self-contained major posts; **`Updates`** (`type: update`) holds small chronological project changes; **`All`** shows everything. Combinable with topic tags (`antigravity`, `windows`, `dev`, `obsidian`, `web`, `meta`) and search.
