@@ -4,153 +4,303 @@
     "category": "antigravity",
     "description": "Curated index of published open-source tools, hooks, and plugins for Google Antigravity.",
     "repo": "https://github.com/silidev/agyTools",
-    "tags": ["Index", "Antigravity", "Plugins"],
-    "featured": true
+    "tags": [
+      "Index",
+      "Antigravity",
+      "Plugins"
+    ],
+    "featured": true,
+    "since": "2026-12-10",
+    "usage": "regular"
   },
   {
     "name": "agy-model-switch",
     "category": "antigravity",
     "description": "One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation.",
     "repo": "https://github.com/silidev/agy-model-switch",
-    "tags": ["AutoHotkey v2", "Windows", "UI Automation"],
-    "featured": true
+    "tags": [
+      "AutoHotkey v2",
+      "Windows",
+      "UI Automation"
+    ],
+    "featured": true,
+    "since": "2026-12-20",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "model-duel",
     "category": "antigravity",
     "description": "Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge.",
     "repo": "https://github.com/silidev/model-duel",
-    "tags": ["MCP App", "Evaluation", "Benchmark"],
-    "featured": true
+    "tags": [
+      "MCP App",
+      "Evaluation",
+      "Benchmark"
+    ],
+    "since": "2026-11-29",
+    "usage": "occasional"
   },
   {
     "name": "antigravity-quota-hook",
     "category": "antigravity",
     "description": "PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.",
     "repo": "https://github.com/silidev/antigravity-quota-hook",
-    "tags": ["Hook", "Quota", "Metrics"]
+    "tags": [
+      "Hook",
+      "Quota",
+      "Metrics"
+    ],
+    "since": "2026-12-04",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "antigravity-GUI-viewer",
     "category": "antigravity",
     "description": "Antigravity plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\\Default.",
     "repo": "https://github.com/silidev/antigravity-GUI-viewer",
-    "tags": ["Windows", "Desktops", "GUI"]
+    "tags": [
+      "Windows",
+      "Desktops",
+      "GUI"
+    ],
+    "since": "2026-11-28",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "agyIdleTasks",
     "category": "antigravity",
     "description": "Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle.",
     "repo": "https://github.com/silidev/agyIdleTasks",
-    "tags": ["Automation", "Task Scheduler", "Idle"]
+    "tags": [
+      "Automation",
+      "Task Scheduler",
+      "Idle"
+    ],
+    "since": "2026-12-10",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "agySleepPC",
     "category": "antigravity",
     "description": "Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep.",
     "repo": "https://github.com/silidev/agySleepPC",
-    "tags": ["Power", "Tray", "LAN"]
+    "tags": [
+      "Power",
+      "Tray",
+      "LAN"
+    ],
+    "since": "2026-12-05",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "agy-notif-tray",
     "category": "antigravity",
     "description": "Lightweight Windows system tray toggle (Auto / On / Off) for Antigravity desktop toast notifications.",
     "repo": "https://github.com/silidev/agy-notif-tray",
-    "tags": ["Windows", "Tray", "Notifications"]
+    "tags": [
+      "Windows",
+      "Tray",
+      "Notifications"
+    ],
+    "since": "2026-12-10",
+    "usage": "occasional",
+    "activeDays": 1
   },
   {
     "name": "AdminGate",
     "category": "antigravity",
     "description": "Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval.",
     "repo": "https://github.com/silidev/AdminGate",
-    "tags": ["Windows", "Elevation", "Audit Log"]
+    "tags": [
+      "Windows",
+      "Elevation",
+      "Audit Log"
+    ],
+    "since": "2026-12-20",
+    "usage": "new"
   },
   {
     "name": "agy-rules-quota-monitor",
     "category": "antigravity",
     "description": "Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts.",
     "repo": "https://github.com/silidev/agy-rules-quota-monitor",
-    "tags": ["Quota", "Monitoring", "PowerShell"]
+    "tags": [
+      "Quota",
+      "Monitoring",
+      "PowerShell"
+    ],
+    "since": "2026-12-15",
+    "usage": "regular"
+  },
+  {
+    "name": "HandyASR",
+    "category": "windows",
+    "description": "Custom Windows fork of Handy speech-to-text with mid-recording partial send, live level meter, and remote ASR support.",
+    "repo": "https://github.com/silidev/Handy",
+    "tags": [
+      "Speech-to-Text",
+      "Tauri",
+      "Windows"
+    ],
+    "featured": true,
+    "since": "2026-12-12",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "TrayIconsMenu",
     "category": "windows",
     "description": "Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding.",
     "repo": "https://github.com/silidev/TrayIconsMenu",
-    "tags": ["Windows 10", "System Tray", "Launcher"],
-    "featured": true
+    "tags": [
+      "Windows 10",
+      "System Tray",
+      "Launcher"
+    ],
+    "featured": true,
+    "since": "2026-12-20",
+    "usage": "new",
+    "activeDays": 1
   },
   {
     "name": "taskbar-app-memory-win10",
     "category": "windows",
     "description": "Windhawk mod for Windows 10 that remembers taskbar button positions of apps and individual windows across restarts.",
     "repo": "https://github.com/silidev/taskbar-app-memory-win10",
-    "tags": ["Windhawk", "Windows 10", "Taskbar"],
-    "featured": true
+    "tags": [
+      "Windhawk",
+      "Windows 10",
+      "Taskbar"
+    ],
+    "featured": true,
+    "since": "2026-12-20",
+    "usage": "new"
   },
   {
     "name": "notif-sidebar",
     "category": "windows",
     "description": "Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows.",
     "repo": "https://github.com/silidev/notif-sidebar",
-    "tags": ["Python", "AppBar", "Notifications"]
+    "tags": [
+      "Python",
+      "AppBar",
+      "Notifications"
+    ],
+    "since": "2026-12-10",
+    "usage": "occasional"
   },
   {
     "name": "IdleAlert",
     "category": "windows",
     "description": "Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds.",
     "repo": "https://github.com/silidev/IdleAlert",
-    "tags": ["Windows", "System Tray", "Monitoring"]
+    "tags": [
+      "Windows",
+      "System Tray",
+      "Monitoring"
+    ],
+    "since": "2026-12-15",
+    "usage": "occasional"
   },
   {
     "name": "QuickAccessSort",
     "category": "windows",
     "description": "Sort pinned directories in Windows Explorer Quick Access alphabetically.",
     "repo": "https://github.com/silidev/QuickAccessSort",
-    "tags": ["Windows Explorer", "Quick Access", "Utility"]
+    "tags": [
+      "Windows Explorer",
+      "Quick Access",
+      "Utility"
+    ],
+    "since": "2026-11-21",
+    "usage": "occasional"
   },
   {
     "name": "AutoADB-plus",
     "category": "windows",
     "description": "PowerShell 7 AutoADB + scrcpy wrapper that wakes, unlocks, and streams console output on Android USB connect.",
     "repo": "https://github.com/silidev/AutoADB-plus",
-    "tags": ["PowerShell", "ADB", "scrcpy"]
+    "tags": [
+      "PowerShell",
+      "ADB",
+      "scrcpy"
+    ],
+    "since": "2026-12-04",
+    "usage": "regular"
   },
   {
     "name": "scrcpy-wifi-safe",
     "category": "windows",
     "description": "Fail-safe PowerShell wrapper for scrcpy with Android 11+ dynamic wireless debugging port discovery.",
     "repo": "https://github.com/silidev/scrcpy-wifi-safe",
-    "tags": ["PowerShell", "Android", "scrcpy"]
+    "tags": [
+      "PowerShell",
+      "Android",
+      "scrcpy"
+    ],
+    "since": "2026-11-16",
+    "usage": "occasional"
   },
   {
     "name": "git-real-deletions",
     "category": "dev",
     "description": "Spot what was truly deleted in Git diffs by filtering out cross-file moves, additions, context, and optional repo duplicates.",
     "repo": "https://github.com/silidev/git-real-deletions",
-    "tags": ["Git", "CLI", "Diff"],
-    "featured": true
+    "tags": [
+      "Git",
+      "CLI",
+      "Diff"
+    ],
+    "featured": true,
+    "since": "2026-12-19",
+    "usage": "daily"
   },
   {
     "name": "obsidian-id-from-title",
     "category": "obsidian",
     "description": "Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title.",
     "repo": "https://github.com/silidev/obsidian-id-from-title",
-    "tags": ["Obsidian", "Frontmatter", "Plugin"]
+    "tags": [
+      "Obsidian",
+      "Frontmatter",
+      "Plugin"
+    ],
+    "since": "2026-12-11",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "obsidian-move-to-subfolder",
     "category": "obsidian",
     "description": "Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename.",
     "repo": "https://github.com/silidev/obsidian-move-to-subfolder",
-    "tags": ["Obsidian", "Files", "Plugin"]
+    "tags": [
+      "Obsidian",
+      "Files",
+      "Plugin"
+    ],
+    "since": "2026-10-20",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "obsididan-move-to-linking-file",
     "category": "obsidian",
     "description": "Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists.",
     "repo": "https://github.com/silidev/obsididan-move-to-linking-file",
-    "tags": ["Obsidian", "Backlinks", "Plugin"]
+    "tags": [
+      "Obsidian",
+      "Backlinks",
+      "Plugin"
+    ],
+    "since": "2026-10-12",
+    "usage": "daily",
+    "activeDays": 1
   },
   {
     "name": "SlowRead",
@@ -158,14 +308,26 @@
     "description": "Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping.",
     "repo": "https://github.com/silidev/SlowRead",
     "demo": "https://silidev.github.io/SlowRead/",
-    "tags": ["PWA", "Accessibility", "Dyslexia"],
-    "featured": true
+    "tags": [
+      "PWA",
+      "Accessibility",
+      "Dyslexia"
+    ],
+    "featured": true,
+    "since": "2026-11-30",
+    "usage": "regular"
   },
   {
     "name": "repeatReader",
     "category": "web",
     "description": "Mobile-first PWA that loops one sentence at a time via the Web Speech API until you advance.",
     "repo": "https://github.com/silidev/repeatReader",
-    "tags": ["PWA", "Web Speech API", "Reading"]
+    "tags": [
+      "PWA",
+      "Web Speech API",
+      "Reading"
+    ],
+    "since": "2026-12-12",
+    "usage": "occasional"
   }
 ]

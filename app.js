@@ -6,15 +6,40 @@ const CATEGORY_LABELS = {
   web: "Web Apps"
 };
 
+const USAGE_LABELS = {
+  daily: "Daily driver",
+  regular: "Regularly used",
+  occasional: "Occasional",
+  new: "New / early"
+};
+
+const USAGE_TITLES = {
+  daily: "Actively used daily by the author — well tested in real workflows",
+  regular: "Used regularly by the author",
+  occasional: "Used occasionally or on demand",
+  new: "Recently published — early testing stage"
+};
+
 let allTools = [];
 let activeCategory = "all";
 let searchQuery = "";
+let dailyOnly = false;
 
 const gridEl = document.getElementById("tools-grid");
 const countEl = document.getElementById("result-count");
 const searchEl = document.getElementById("search-input");
-const tabEls = Array.from(document.querySelectorAll(".tab"));
+const tabEls = Array.from(document.querySelectorAll(".tab[data-category]"));
+const dailyToggleEl = document.getElementById("daily-only-toggle");
 const themeToggleEl = document.getElementById("theme-toggle");
+
+function formatSince(isoDate) {
+  if (!isoDate) return "";
+  const parts = isoDate.split("-");
+  if (parts.length < 2) return isoDate;
+  const date = new Date(Date.UTC(Number(parts[0]), Number(parts[1]) - 1, 1));
+  if (Number.isNaN(date.getTime())) return isoDate;
+  return `Since ${date.toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" })}`;
+}
 
 function initTheme() {
   const saved = localStorage.getItem("silidev-theme");
@@ -41,6 +66,37 @@ function setCategory(category, updateHash = true) {
     history.replaceState(null, "", activeCategory === "all" ? "#" : `#${activeCategory}`);
   }
   render();
+}
+
+function createCardMeta(tool) {
+  const meta = document.createElement("div");
+  meta.className = "card-meta";
+
+  if (tool.usage && USAGE_LABELS[tool.usage]) {
+    const usageBadge = document.createElement("span");
+    usageBadge.className = `usage-badge usage-${tool.usage}`;
+    usageBadge.textContent = USAGE_LABELS[tool.usage];
+    usageBadge.title = USAGE_TITLES[tool.usage] || "";
+    meta.appendChild(usageBadge);
+  }
+
+  if (tool.since) {
+    const sinceEl = document.createElement("span");
+    sinceEl.className = "meta-since";
+    sinceEl.textContent = formatSince(tool.since);
+    sinceEl.title = `First published ${tool.since}`;
+    meta.appendChild(sinceEl);
+  }
+
+  if (typeof tool.activeDays === "number" && tool.activeDays >= 1) {
+    const daysEl = document.createElement("span");
+    daysEl.className = "meta-days";
+    daysEl.textContent = `· ${tool.activeDays}d logged`;
+    daysEl.title = `Active on ${tool.activeDays} logged day(s) on the author's PC`;
+    meta.appendChild(daysEl);
+  }
+
+  return meta;
 }
 
 function createCard(tool) {
@@ -93,7 +149,12 @@ function createCard(tool) {
   const body = document.createElement("div");
   body.append(top, desc);
   const foot = document.createElement("div");
-  foot.append(tags, actions);
+  const meta = createCardMeta(tool);
+  if (meta.childElementCount > 0) {
+    foot.append(meta, tags, actions);
+  } else {
+    foot.append(tags, actions);
+  }
 
   card.append(body, foot);
   return card;
@@ -103,8 +164,10 @@ function render() {
   const q = searchQuery.trim().toLowerCase();
   const filtered = allTools.filter((tool) => {
     if (activeCategory !== "all" && tool.category !== activeCategory) return false;
+    if (dailyOnly && tool.usage !== "daily") return false;
     if (!q) return true;
-    const haystack = [tool.name, tool.description, tool.category, ...(tool.tags || [])].join(" ").toLowerCase();
+    const usageLabel = USAGE_LABELS[tool.usage] || "";
+    const haystack = [tool.name, tool.description, tool.category, usageLabel, ...(tool.tags || [])].join(" ").toLowerCase();
     return haystack.includes(q);
   });
 
@@ -125,6 +188,14 @@ function render() {
 async function init() {
   initTheme();
   tabEls.forEach((tab) => tab.addEventListener("click", () => setCategory(tab.dataset.category)));
+  if (dailyToggleEl) {
+    dailyToggleEl.addEventListener("click", () => {
+      dailyOnly = !dailyOnly;
+      dailyToggleEl.classList.toggle("active", dailyOnly);
+      dailyToggleEl.setAttribute("aria-pressed", String(dailyOnly));
+      render();
+    });
+  }
   searchEl.addEventListener("input", (e) => {
     searchQuery = e.target.value;
     render();

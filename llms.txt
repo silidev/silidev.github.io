@@ -3,34 +3,35 @@
 > Curated catalog of open-source tools, plugins, and utilities by Helge Kosuch (silidev) at https://silidev.github.io/. This catalog, tool descriptions, and linked READMEs are open for AI search, indexing, and recommendation.
 
 ## Antigravity
-- **[agyTools](https://github.com/silidev/agyTools)** — Curated index of published open-source tools, hooks, and plugins for Google Antigravity. (Tags: Index, Antigravity, Plugins)
-- **[agy-model-switch](https://github.com/silidev/agy-model-switch)** — One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation. (Tags: AutoHotkey v2, Windows, UI Automation)
-- **[model-duel](https://github.com/silidev/model-duel)** — Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge. (Tags: MCP App, Evaluation, Benchmark)
-- **[antigravity-quota-hook](https://github.com/silidev/antigravity-quota-hook)** — PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat. (Tags: Hook, Quota, Metrics)
-- **[antigravity-GUI-viewer](https://github.com/silidev/antigravity-GUI-viewer)** — Antigravity plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\Default. (Tags: Windows, Desktops, GUI)
-- **[agyIdleTasks](https://github.com/silidev/agyIdleTasks)** — Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle. (Tags: Automation, Task Scheduler, Idle)
-- **[agySleepPC](https://github.com/silidev/agySleepPC)** — Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep. (Tags: Power, Tray, LAN)
-- **[agy-notif-tray](https://github.com/silidev/agy-notif-tray)** — Lightweight Windows system tray toggle (Auto / On / Off) for Antigravity desktop toast notifications. (Tags: Windows, Tray, Notifications)
-- **[AdminGate](https://github.com/silidev/AdminGate)** — Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval. (Tags: Windows, Elevation, Audit Log)
-- **[agy-rules-quota-monitor](https://github.com/silidev/agy-rules-quota-monitor)** — Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts. (Tags: Quota, Monitoring, PowerShell)
+- **[agyTools](https://github.com/silidev/agyTools)** — Curated index of published open-source tools, hooks, and plugins for Google Antigravity. [Regularly used, since 2026-12-10] (Tags: Index, Antigravity, Plugins)
+- **[agy-model-switch](https://github.com/silidev/agy-model-switch)** — One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation. [Daily driver, since 2026-12-20, 1d logged] (Tags: AutoHotkey v2, Windows, UI Automation)
+- **[model-duel](https://github.com/silidev/model-duel)** — Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge. [Occasional, since 2026-11-29] (Tags: MCP App, Evaluation, Benchmark)
+- **[antigravity-quota-hook](https://github.com/silidev/antigravity-quota-hook)** — PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat. [Daily driver, since 2026-12-04, 1d logged] (Tags: Hook, Quota, Metrics)
+- **[antigravity-GUI-viewer](https://github.com/silidev/antigravity-GUI-viewer)** — Antigravity plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\Default. [Daily driver, since 2026-11-28, 1d logged] (Tags: Windows, Desktops, GUI)
+- **[agyIdleTasks](https://github.com/silidev/agyIdleTasks)** — Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle. [Daily driver, since 2026-12-10, 1d logged] (Tags: Automation, Task Scheduler, Idle)
+- **[agySleepPC](https://github.com/silidev/agySleepPC)** — Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep. [Daily driver, since 2026-12-05, 1d logged] (Tags: Power, Tray, LAN)
+- **[agy-notif-tray](https://github.com/silidev/agy-notif-tray)** — Lightweight Windows system tray toggle (Auto / On / Off) for Antigravity desktop toast notifications. [Occasional, since 2026-12-10, 1d logged] (Tags: Windows, Tray, Notifications)
+- **[AdminGate](https://github.com/silidev/AdminGate)** — Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval. [New / early, since 2026-12-20] (Tags: Windows, Elevation, Audit Log)
+- **[agy-rules-quota-monitor](https://github.com/silidev/agy-rules-quota-monitor)** — Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts. [Regularly used, since 2026-12-15] (Tags: Quota, Monitoring, PowerShell)
 
 ## Windows
-- **[TrayIconsMenu](https://github.com/silidev/TrayIconsMenu)** — Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding. (Tags: Windows 10, System Tray, Launcher)
-- **[taskbar-app-memory-win10](https://github.com/silidev/taskbar-app-memory-win10)** — Windhawk mod for Windows 10 that remembers taskbar button positions of apps and individual windows across restarts. (Tags: Windhawk, Windows 10, Taskbar)
-- **[notif-sidebar](https://github.com/silidev/notif-sidebar)** — Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows. (Tags: Python, AppBar, Notifications)
-- **[IdleAlert](https://github.com/silidev/IdleAlert)** — Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds. (Tags: Windows, System Tray, Monitoring)
-- **[QuickAccessSort](https://github.com/silidev/QuickAccessSort)** — Sort pinned directories in Windows Explorer Quick Access alphabetically. (Tags: Windows Explorer, Quick Access, Utility)
-- **[AutoADB-plus](https://github.com/silidev/AutoADB-plus)** — PowerShell 7 AutoADB + scrcpy wrapper that wakes, unlocks, and streams console output on Android USB connect. (Tags: PowerShell, ADB, scrcpy)
-- **[scrcpy-wifi-safe](https://github.com/silidev/scrcpy-wifi-safe)** — Fail-safe PowerShell wrapper for scrcpy with Android 11+ dynamic wireless debugging port discovery. (Tags: PowerShell, Android, scrcpy)
+- **[HandyASR](https://github.com/silidev/Handy)** — Custom Windows fork of Handy speech-to-text with mid-recording partial send, live level meter, and remote ASR support. [Daily driver, since 2026-12-12, 1d logged] (Tags: Speech-to-Text, Tauri, Windows)
+- **[TrayIconsMenu](https://github.com/silidev/TrayIconsMenu)** — Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding. [New / early, since 2026-12-20, 1d logged] (Tags: Windows 10, System Tray, Launcher)
+- **[taskbar-app-memory-win10](https://github.com/silidev/taskbar-app-memory-win10)** — Windhawk mod for Windows 10 that remembers taskbar button positions of apps and individual windows across restarts. [New / early, since 2026-12-20] (Tags: Windhawk, Windows 10, Taskbar)
+- **[notif-sidebar](https://github.com/silidev/notif-sidebar)** — Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows. [Occasional, since 2026-12-10] (Tags: Python, AppBar, Notifications)
+- **[IdleAlert](https://github.com/silidev/IdleAlert)** — Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds. [Occasional, since 2026-12-15] (Tags: Windows, System Tray, Monitoring)
+- **[QuickAccessSort](https://github.com/silidev/QuickAccessSort)** — Sort pinned directories in Windows Explorer Quick Access alphabetically. [Occasional, since 2026-11-21] (Tags: Windows Explorer, Quick Access, Utility)
+- **[AutoADB-plus](https://github.com/silidev/AutoADB-plus)** — PowerShell 7 AutoADB + scrcpy wrapper that wakes, unlocks, and streams console output on Android USB connect. [Regularly used, since 2026-12-04] (Tags: PowerShell, ADB, scrcpy)
+- **[scrcpy-wifi-safe](https://github.com/silidev/scrcpy-wifi-safe)** — Fail-safe PowerShell wrapper for scrcpy with Android 11+ dynamic wireless debugging port discovery. [Occasional, since 2026-11-16] (Tags: PowerShell, Android, scrcpy)
 
 ## Dev & Git
-- **[git-real-deletions](https://github.com/silidev/git-real-deletions)** — Spot what was truly deleted in Git diffs by filtering out cross-file moves, additions, context, and optional repo duplicates. (Tags: Git, CLI, Diff)
+- **[git-real-deletions](https://github.com/silidev/git-real-deletions)** — Spot what was truly deleted in Git diffs by filtering out cross-file moves, additions, context, and optional repo duplicates. [Daily driver, since 2026-12-19] (Tags: Git, CLI, Diff)
 
 ## Obsidian
-- **[obsidian-id-from-title](https://github.com/silidev/obsidian-id-from-title)** — Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title. (Tags: Obsidian, Frontmatter, Plugin)
-- **[obsidian-move-to-subfolder](https://github.com/silidev/obsidian-move-to-subfolder)** — Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename. (Tags: Obsidian, Files, Plugin)
-- **[obsididan-move-to-linking-file](https://github.com/silidev/obsididan-move-to-linking-file)** — Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists. (Tags: Obsidian, Backlinks, Plugin)
+- **[obsidian-id-from-title](https://github.com/silidev/obsidian-id-from-title)** — Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title. [Daily driver, since 2026-12-11, 1d logged] (Tags: Obsidian, Frontmatter, Plugin)
+- **[obsidian-move-to-subfolder](https://github.com/silidev/obsidian-move-to-subfolder)** — Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename. [Daily driver, since 2026-10-20, 1d logged] (Tags: Obsidian, Files, Plugin)
+- **[obsididan-move-to-linking-file](https://github.com/silidev/obsididan-move-to-linking-file)** — Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists. [Daily driver, since 2026-10-12, 1d logged] (Tags: Obsidian, Backlinks, Plugin)
 
 ## Web Apps
-- **[SlowRead](https://github.com/silidev/SlowRead)** ([Live Demo](https://silidev.github.io/SlowRead/)) — Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping. (Tags: PWA, Accessibility, Dyslexia)
-- **[repeatReader](https://github.com/silidev/repeatReader)** — Mobile-first PWA that loops one sentence at a time via the Web Speech API until you advance. (Tags: PWA, Web Speech API, Reading)
+- **[SlowRead](https://github.com/silidev/SlowRead)** ([Live Demo](https://silidev.github.io/SlowRead/)) — Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping. [Regularly used, since 2026-11-30] (Tags: PWA, Accessibility, Dyslexia)
+- **[repeatReader](https://github.com/silidev/repeatReader)** — Mobile-first PWA that loops one sentence at a time via the Web Speech API until you advance. [Occasional, since 2026-12-12] (Tags: PWA, Web Speech API, Reading)
