@@ -40,6 +40,15 @@ function Test-ToolsJsonSchema {
   foreach ($t in $tools) {
     Assert-True ($t.since -match '^\d{4}-\d{2}-\d{2}$') "$($t.name) must have YYYY-MM-DD since" $testName
     Assert-True ($validUsage -contains $t.usage) "$($t.name) must have valid usage" $testName
+    if ($t.PSObject.Properties['screenshot'] -and $t.screenshot) {
+      $shotPath = Join-Path $root ($t.screenshot -replace '/', '\')
+      Assert-True (Test-Path $shotPath) "$($t.name) screenshot file must exist at $shotPath" $testName
+      Assert-True ($t.PSObject.Properties['screenshotAlt'] -and [bool]$t.screenshotAlt) "$($t.name) must have screenshotAlt when screenshot is set" $testName
+    }
+  }
+  foreach ($reqName in @('agy-model-switch', 'TrayIconsMenu', 'HandyASR', 'agySleepPC')) {
+    $entry = $tools | Where-Object { $_.name -eq $reqName } | Select-Object -First 1
+    Assert-True ($null -ne $entry -and [bool]$entry.screenshot) "$reqName must have screenshot configured" $testName
   }
 }
 
@@ -53,6 +62,9 @@ function Test-SyncedOutputs {
   Assert-True ($html.Contains('Showing 24 of 24 tools')) 'index.html must show 24 of 24 tools' $testName
   Assert-True ($html.Contains('usage-badge usage-daily')) 'index.html must contain usage-daily badge' $testName
   Assert-True ($html.Contains('"datePublished": "2026-12-12"')) 'index.html JSON-LD must include datePublished' $testName
+  Assert-True ($html.Contains('class="card-shot"')) 'index.html must contain card-shot preview button' $testName
+  Assert-True ($html.Contains('id="screenshot-lightbox"')) 'index.html must contain screenshot-lightbox dialog' $testName
+  Assert-True ($html.Contains('"screenshot": "https://silidev.github.io/screenshots/agy-model-switch.png"')) 'index.html JSON-LD must include screenshot URL' $testName
   Assert-True ($llms.Contains('**[HandyASR](https://github.com/silidev/Handy)**')) 'llms.txt must include HandyASR' $testName
   Assert-True ($llms.Contains('[Daily driver, since 2026-12-12')) 'llms.txt must include usage and since metadata' $testName
 }

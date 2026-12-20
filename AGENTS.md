@@ -9,6 +9,7 @@
     - `since` (`YYYY-MM-DD`): first publication / initial commit date.
     - `usage`: `"daily"` (`Daily driver`), `"regular"` (`Regularly used`), `"occasional"` (`Occasional`), or `"new"` (`New / early`).
     - `activeDays` (optional integer): merged from `%LOCALAPPDATA%\silidev-usage\usage.json` via `scripts\sync-catalog.ps1 -ImportUsage`.
+    - `screenshot` / `screenshotAlt` (optional strings): relative path under `screenshots/` (e.g., `screenshots/<tool>.png`) and alt text; rendered as a clickable card preview + modal lightbox and emitted in `SoftwareApplication` JSON-LD.
   - `WHEN` a new public tool is published -> append its entry to `tools.json`, run `pwsh -NoProfile -File .\scripts\sync-catalog.ps1` (pre-renders static HTML cards + `SoftwareApplication` JSON-LD in `index.html` and regenerates `llms.txt`), commit & push.
 - **Usage tracker:**
   - `scripts\Track-ToolUsage.ps1` logs active tools on HP18 once per day into `%LOCALAPPDATA%\silidev-usage\usage.json` (never committed; pass `-SyncCatalog` to merge integer `activeDays` into `tools.json`).

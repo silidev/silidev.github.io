@@ -97,6 +97,11 @@ $cards = foreach ($t in $tools) {
     "          <div class=`"card-meta`">`n$($metaParts -join "`n")`n          </div>`n"
   } else { '' }
 
+  $shotHtml = if ($t.PSObject.Properties['screenshot'] -and $t.screenshot) {
+    $alt = if ($t.PSObject.Properties['screenshotAlt'] -and $t.screenshotAlt) { $t.screenshotAlt } else { "$($t.name) screenshot" }
+    "`n          <button type=`"button`" class=`"card-shot`" title=`"Click to enlarge screenshot`" data-shot=`"$(Esc $t.screenshot)`" data-alt=`"$(Esc $alt)`">`n            <img src=`"$(Esc $t.screenshot)`" alt=`"$(Esc $alt)`" loading=`"lazy`" />`n          </button>"
+  } else { '' }
+
 @"
       <article class="card">
         <div>
@@ -104,7 +109,7 @@ $cards = foreach ($t in $tools) {
             <h2 class="card-title">$(Esc $t.name)</h2>
             <span class="badge badge-$(Esc $t.category)">$(Esc $catLabel)</span>
           </div>
-          <p class="card-desc">$(Esc $t.description)</p>
+          <p class="card-desc">$(Esc $t.description)</p>$shotHtml
         </div>
         <div>
 $metaHtml          <div class="tags">
@@ -136,6 +141,9 @@ $listItems = for ($i = 0; $i -lt $tools.Count; $i++) {
   }
   if ($t.since) {
     $item['datePublished'] = $t.since
+  }
+  if ($t.PSObject.Properties['screenshot'] -and $t.screenshot) {
+    $item['screenshot'] = "https://silidev.github.io/$($t.screenshot)"
   }
   [ordered]@{
     '@type'  = 'ListItem'

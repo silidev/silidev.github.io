@@ -148,6 +148,21 @@ function createCard(tool) {
 
   const body = document.createElement("div");
   body.append(top, desc);
+  if (tool.screenshot) {
+    const shotBtn = document.createElement("button");
+    shotBtn.type = "button";
+    shotBtn.className = "card-shot";
+    shotBtn.title = "Click to enlarge screenshot";
+    const altText = tool.screenshotAlt || `${tool.name} screenshot`;
+    shotBtn.dataset.shot = tool.screenshot;
+    shotBtn.dataset.alt = altText;
+    const img = document.createElement("img");
+    img.src = tool.screenshot;
+    img.alt = altText;
+    img.loading = "lazy";
+    shotBtn.appendChild(img);
+    body.appendChild(shotBtn);
+  }
   const foot = document.createElement("div");
   const meta = createCardMeta(tool);
   if (meta.childElementCount > 0) {
@@ -185,8 +200,31 @@ function render() {
   filtered.forEach((tool) => gridEl.appendChild(createCard(tool)));
 }
 
+function initLightbox() {
+  const lightboxEl = document.getElementById("screenshot-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  const lightboxClose = document.getElementById("lightbox-close");
+  if (!lightboxEl || !lightboxImg || !lightboxCaption || !lightboxClose) return;
+
+  gridEl.addEventListener("click", (e) => {
+    const btn = e.target.closest(".card-shot");
+    if (!btn) return;
+    lightboxImg.src = btn.dataset.shot || "";
+    lightboxImg.alt = btn.dataset.alt || "";
+    lightboxCaption.textContent = btn.dataset.alt || "";
+    lightboxEl.showModal();
+  });
+
+  lightboxClose.addEventListener("click", () => lightboxEl.close());
+  lightboxEl.addEventListener("click", (e) => {
+    if (e.target === lightboxEl) lightboxEl.close();
+  });
+}
+
 async function init() {
   initTheme();
+  initLightbox();
   tabEls.forEach((tab) => tab.addEventListener("click", () => setCategory(tab.dataset.category)));
   if (dailyToggleEl) {
     dailyToggleEl.addEventListener("click", () => {
