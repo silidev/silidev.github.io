@@ -73,7 +73,8 @@
               "name": "Helge Kosuch",
               "alternateName": "silidev"
             },
-            "datePublished": "2026-12-20"
+            "datePublished": "2026-12-20",
+            "screenshot": "https://silidev.github.io/screenshots/agy-model-switch.png"
           }
         },
         {
@@ -168,7 +169,8 @@
               "name": "Helge Kosuch",
               "alternateName": "silidev"
             },
-            "datePublished": "2026-12-05"
+            "datePublished": "2026-12-05",
+            "screenshot": "https://silidev.github.io/screenshots/agySleepPC.png"
           }
         },
         {
@@ -244,7 +246,8 @@
               "name": "Helge Kosuch",
               "alternateName": "silidev"
             },
-            "datePublished": "2026-12-12"
+            "datePublished": "2026-12-12",
+            "screenshot": "https://silidev.github.io/screenshots/HandyASR.png"
           }
         },
         {
@@ -263,7 +266,8 @@
               "name": "Helge Kosuch",
               "alternateName": "silidev"
             },
-            "datePublished": "2026-12-20"
+            "datePublished": "2026-12-20",
+            "screenshot": "https://silidev.github.io/screenshots/TrayIconsMenu.png"
           }
         },
         {
@@ -567,6 +571,9 @@
             <span class="badge badge-antigravity">Antigravity</span>
           </div>
           <p class="card-desc">One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation.</p>
+          <button type="button" class="card-shot" title="Click to enlarge screenshot" data-shot="screenshots/agy-model-switch.png" data-alt="Live model overlay badge showing weekly quota next to Antigravity&#39;s model selector">
+            <img src="screenshots/agy-model-switch.png" alt="Live model overlay badge showing weekly quota next to Antigravity&#39;s model selector" loading="lazy" />
+          </button>
         </div>
         <div>
           <div class="card-meta">
@@ -665,7 +672,7 @@
         </div>
         <div>
           <div class="card-meta">
-            <span class="usage-badge usage-daily" title="Actively used daily by the author — well tested in real workflows">Daily driver</span>
+            <span class="usage-badge usage-occasional" title="Used occasionally or on demand">Occasional</span>
             <span class="meta-since" title="First published 2026-12-10">Since Dec 2026</span>
             <span class="meta-days" title="Active on 1 logged day(s) on the author's PC">· 1d logged</span>
           </div>
@@ -686,6 +693,9 @@
             <span class="badge badge-antigravity">Antigravity</span>
           </div>
           <p class="card-desc">Windows auto-standby watcher tracking user idle time, Antigravity activity, and system load with a tray pause toggle and LAN remote-sleep.</p>
+          <button type="button" class="card-shot" title="Click to enlarge screenshot" data-shot="screenshots/agySleepPC.png" data-alt="agySleepPC Windows system tray context menu with sleep timeout and pause presets">
+            <img src="screenshots/agySleepPC.png" alt="agySleepPC Windows system tray context menu with sleep timeout and pause presets" loading="lazy" />
+          </button>
         </div>
         <div>
           <div class="card-meta">
@@ -780,6 +790,9 @@
             <span class="badge badge-windows">Windows</span>
           </div>
           <p class="card-desc">Custom Windows fork of Handy speech-to-text with mid-recording partial send, live level meter, and remote ASR support.</p>
+          <button type="button" class="card-shot" title="Click to enlarge screenshot" data-shot="screenshots/HandyASR.png" data-alt="HandyASR recording overlay with target app indicator, live dB level bar, and controls">
+            <img src="screenshots/HandyASR.png" alt="HandyASR recording overlay with target app indicator, live dB level bar, and controls" loading="lazy" />
+          </button>
         </div>
         <div>
           <div class="card-meta">
@@ -804,6 +817,9 @@
             <span class="badge badge-windows">Windows</span>
           </div>
           <p class="card-desc">Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding.</p>
+          <button type="button" class="card-shot" title="Click to enlarge screenshot" data-shot="screenshots/TrayIconsMenu.png" data-alt="TrayIconsMenu alphabetically sorted, searchable Windows 10 system tray popup">
+            <img src="screenshots/TrayIconsMenu.png" alt="TrayIconsMenu alphabetically sorted, searchable Windows 10 system tray popup" loading="lazy" />
+          </button>
         </div>
         <div>
           <div class="card-meta">
@@ -969,7 +985,7 @@
         </div>
         <div>
           <div class="card-meta">
-            <span class="usage-badge usage-daily" title="Actively used daily by the author — well tested in real workflows">Daily driver</span>
+            <span class="usage-badge usage-new" title="Recently published — early testing stage">New / early</span>
             <span class="meta-since" title="First published 2026-12-19">Since Dec 2026</span>
           </div>
           <div class="tags">
@@ -992,7 +1008,7 @@
         </div>
         <div>
           <div class="card-meta">
-            <span class="usage-badge usage-daily" title="Actively used daily by the author — well tested in real workflows">Daily driver</span>
+            <span class="usage-badge usage-occasional" title="Used occasionally or on demand">Occasional</span>
             <span class="meta-since" title="First published 2026-12-11">Since Dec 2026</span>
             <span class="meta-days" title="Active on 1 logged day(s) on the author's PC">· 1d logged</span>
           </div>
@@ -1115,6 +1131,14 @@
       </nav>
     </div>
   </footer>
+
+  <dialog id="screenshot-lightbox" class="lightbox" aria-label="Screenshot preview">
+    <div class="lightbox-header">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+      <button id="lightbox-close" class="btn" type="button">Close</button>
+    </div>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+  </dialog>
 
   <script src="app.js" defer></script>
 </body>

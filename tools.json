@@ -26,7 +26,9 @@
     "featured": true,
     "since": "2026-12-20",
     "usage": "daily",
-    "activeDays": 1
+    "activeDays": 1,
+    "screenshot": "screenshots/agy-model-switch.png",
+    "screenshotAlt": "Live model overlay badge showing weekly quota next to Antigravity's model selector"
   },
   {
     "name": "model-duel",
@@ -80,7 +82,7 @@
       "Idle"
     ],
     "since": "2026-12-10",
-    "usage": "daily",
+    "usage": "occasional",
     "activeDays": 1
   },
   {
@@ -95,7 +97,9 @@
     ],
     "since": "2026-12-05",
     "usage": "daily",
-    "activeDays": 1
+    "activeDays": 1,
+    "screenshot": "screenshots/agySleepPC.png",
+    "screenshotAlt": "agySleepPC Windows system tray context menu with sleep timeout and pause presets"
   },
   {
     "name": "agy-notif-tray",
@@ -150,7 +154,9 @@
     "featured": true,
     "since": "2026-12-12",
     "usage": "daily",
-    "activeDays": 1
+    "activeDays": 1,
+    "screenshot": "screenshots/HandyASR.png",
+    "screenshotAlt": "HandyASR recording overlay with target app indicator, live dB level bar, and controls"
   },
   {
     "name": "TrayIconsMenu",
@@ -165,7 +171,9 @@
     "featured": true,
     "since": "2026-12-20",
     "usage": "new",
-    "activeDays": 1
+    "activeDays": 1,
+    "screenshot": "screenshots/TrayIconsMenu.png",
+    "screenshotAlt": "TrayIconsMenu alphabetically sorted, searchable Windows 10 system tray popup"
   },
   {
     "name": "taskbar-app-memory-win10",
@@ -258,7 +266,7 @@
     ],
     "featured": true,
     "since": "2026-12-19",
-    "usage": "daily"
+    "usage": "new"
   },
   {
     "name": "obsidian-id-from-title",
@@ -271,7 +279,7 @@
       "Plugin"
     ],
     "since": "2026-12-11",
-    "usage": "daily",
+    "usage": "occasional",
     "activeDays": 1
   },
   {
