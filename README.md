@@ -5,7 +5,12 @@ A single, fast, searchable overview page at [silidev.github.io](https://silidev.
 
 ## Live Site
 - Catalog: [https://silidev.github.io/](https://silidev.github.io/)
+- Blog (Highlights first, optional Updates): [https://silidev.github.io/blog/](https://silidev.github.io/blog/)
+- Editorial guidelines: [https://silidev.github.io/blog/editorial.html](https://silidev.github.io/blog/editorial.html)
 - Direct category links: `#antigravity`, `#windows`, `#dev`, `#obsidian`, `#web`
+
+## In Testing
+- Static blog under `blog/` (`Highlights` default filter, `Updates`, `All`, topic tags, search, `highlights.xml` & `feed.xml` RSS feeds) with initial retroactive posts across published projects.
 
 ## Android TWA Support
 This repository also hosts `.well-known/assetlinks.json` (Digital Asset Links) so Trusted Web Activity (TWA) Android apps published for PWAs under `https://silidev.github.io/*` open fullscreen without a browser address bar.

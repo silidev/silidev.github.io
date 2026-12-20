@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>silidev Blog — Highlights &amp; Project Updates</title>
+  <meta name="description" content="Why-first technical posts and optional chronological project updates by Helge Kosuch (silidev)." />
+  <link rel="alternate" type="application/rss+xml" title="silidev Blog (Highlights)" href="highlights.xml" />
+  <link rel="alternate" type="application/rss+xml" title="silidev Blog (All posts)" href="feed.xml" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow"><a class="eyebrow-link" href="../">silidev.github.io</a> / blog</p>
+        <h1>Notes &amp; Highlights</h1>
+        <p class="subtitle">Why-first write-ups on tools I build. Lively headlines, calm zero-bullshit reading. Minor updates stay tucked away until you ask for them.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="../" title="Back to tools catalog">Tools</a>
+        <a class="btn btn-primary" href="index.html">Blog</a>
+        <a class="btn" href="editorial.html">Editorial</a>
+        <a class="btn" href="highlights.xml" title="RSS feed: Highlights only">RSS</a>
+        <button id="theme-toggle" class="btn" type="button" title="Toggle light/dark theme">Theme</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="blog-controls" aria-label="Filter posts">
+      <div class="controls-row">
+        <div class="tabs" role="tablist" aria-label="Post importance">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-view="major" title="Self-contained major posts (default)">Highlights</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-view="update" title="Smaller chronological project updates">Updates</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-view="all" title="All posts sorted by date">All</button>
+        </div>
+        <div class="search-wrap">
+          <input id="blog-search" type="search" placeholder="Search posts, projects, tags…" aria-label="Search blog posts" />
+        </div>
+      </div>
+      <div class="tag-filter" aria-label="Filter by topic">
+        <button class="pill active" type="button" data-tag="all">All topics</button> <button class="pill" type="button" data-tag="antigravity">antigravity</button> <button class="pill" type="button" data-tag="windows">windows</button> <button class="pill" type="button" data-tag="dev">dev</button> <button class="pill" type="button" data-tag="obsidian">obsidian</button> <button class="pill" type="button" data-tag="web">web</button> <button class="pill" type="button" data-tag="meta">meta</button>
+      </div>
+    </section>
+    <p id="post-count" class="result-count"></p>
+    <section id="post-list" class="post-list" aria-label="Blog posts">
+      <article class="post-card" data-type="major" data-tags="meta dev" data-project="silidev.github.io"><div class="post-meta"><time datetime="2026-12-20">2026-12-20</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">silidev.github.io</span> <span class="badge badge-meta">meta</span> <span class="badge badge-dev">dev</span></div></div><h2 class="post-title"><a href="2026-12-20-welcome-to-the-blog.html">Why I Built a Blog That Hides Half Its Own Posts by Default</a></h2><p class="post-summary">A Simon Willison-inspired static blog built to protect your attention: Highlights first, small project updates on demand, and zero fluff.</p></article>
+<article class="post-card" data-type="major" data-tags="windows" data-project="TrayIconsMenu"><div class="post-meta"><time datetime="2026-12-20">2026-12-20</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">TrayIconsMenu</span> <span class="badge badge-windows">windows</span></div></div><h2 class="post-title"><a href="2026-12-20-tray-icons-menu.html">Your Windows 10 System Tray Is a Mess — Here Is an Alphabetical Fix</a></h2><p class="post-summary">An alphabetically sorted, searchable Windows 10 system tray popup with real icons and direct click forwarding.</p></article>
+<article class="post-card" data-type="update" data-tags="windows" data-project="taskbar-app-memory-win10" hidden><div class="post-meta"><time datetime="2026-12-20">2026-12-20</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">taskbar-app-memory-win10</span> <span class="badge badge-windows">windows</span></div></div><h2 class="post-title"><a href="2026-12-20-taskbar-app-memory-win10.html">Windows 10 Kept Shuffling My Taskbar — Now a Windhawk Mod Remembers It</a></h2><p class="post-summary">Published taskbar-app-memory-win10, a Windhawk mod that preserves taskbar button order across restarts on Windows 10.</p></article>
+<article class="post-card" data-type="major" data-tags="antigravity windows" data-project="agy-model-switch"><div class="post-meta"><time datetime="2026-12-20">2026-12-20</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">agy-model-switch</span> <span class="badge badge-antigravity">antigravity</span> <span class="badge badge-windows">windows</span></div></div><h2 class="post-title"><a href="2026-12-20-agy-model-switch.html">Stop Clicking Three Menus Every Time You Want a Smarter AI Model</a></h2><p class="post-summary">A one-key AutoHotkey v2 switcher for Google Antigravity on Windows that changes both model and thinking effort — plus a live quota badge.</p></article>
+<article class="post-card" data-type="update" data-tags="antigravity windows" data-project="AdminGate" hidden><div class="post-meta"><time datetime="2026-12-20">2026-12-20</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">AdminGate</span> <span class="badge badge-antigravity">antigravity</span> <span class="badge badge-windows">windows</span></div></div><h2 class="post-title"><a href="2026-12-20-admingate-launch.html">AdminGate: Elevated Commands With an Audit Log Instead of Endless UAC Prompts</a></h2><p class="post-summary">Initial release of AdminGate, a Windows system tray runner for elevated commands with per-conversation tabs and destructive-command approval.</p></article>
+<article class="post-card" data-type="major" data-tags="dev" data-project="git-real-deletions"><div class="post-meta"><time datetime="2026-12-19">2026-12-19</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">git-real-deletions</span> <span class="badge badge-dev">dev</span></div></div><h2 class="post-title"><a href="2026-12-19-git-real-deletions.html">Git Diff Lies About Deletions — This Tool Shows What Actually Vanished</a></h2><p class="post-summary">A CLI tool that filters out cross-file moves, additions, and context so you only see lines that were truly deleted.</p></article>
+<article class="post-card" data-type="update" data-tags="antigravity" data-project="agy-rules-quota-monitor" hidden><div class="post-meta"><time datetime="2026-12-15">2026-12-15</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">agy-rules-quota-monitor</span> <span class="badge badge-antigravity">antigravity</span></div></div><h2 class="post-title"><a href="2026-12-15-agy-rules-quota-monitor.html">A Zero-Token Weekly Check for Rules &amp; MCP Quota Overhead</a></h2><p class="post-summary">Published agy-rules-quota-monitor to track how much of your Antigravity budget goes to rules, skills, and MCP tool definitions.</p></article>
+<article class="post-card" data-type="update" data-tags="web" data-project="repeatReader" hidden><div class="post-meta"><time datetime="2026-12-12">2026-12-12</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">repeatReader</span> <span class="badge badge-web">web</span></div></div><h2 class="post-title"><a href="2026-12-12-repeatreader.html">repeatReader: One Sentence on Loop Until You Tap Next</a></h2><p class="post-summary">A mobile-first PWA using the Web Speech API to read one sentence repeatedly until you decide to move on.</p></article>
+<article class="post-card" data-type="major" data-tags="windows dev" data-project="HandyASR"><div class="post-meta"><time datetime="2026-12-12">2026-12-12</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">HandyASR</span> <span class="badge badge-windows">windows</span> <span class="badge badge-dev">dev</span></div></div><h2 class="post-title"><a href="2026-12-12-handy-asr.html">I Forked a Speech-to-Text App Because Waiting for Long Recordings Broke My Flow</a></h2><p class="post-summary">A custom Windows fork of Handy speech-to-text adding mid-recording partial send, a live dB level meter, and remote ASR support.</p></article>
+<article class="post-card" data-type="update" data-tags="antigravity" data-project="antigravity-quota-hook" hidden><div class="post-meta"><time datetime="2026-12-04">2026-12-04</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">antigravity-quota-hook</span> <span class="badge badge-antigravity">antigravity</span></div></div><h2 class="post-title"><a href="2026-12-04-antigravity-quota-hook.html">See Your Exact Weekly Quota Delta Right Inside Every Chat Turn</a></h2><p class="post-summary">PostInvocation hook that reports remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.</p></article>
+<article class="post-card" data-type="major" data-tags="web" data-project="SlowRead"><div class="post-meta"><time datetime="2026-11-30">2026-11-30</time><div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">SlowRead</span> <span class="badge badge-web">web</span></div></div><h2 class="post-title"><a href="2026-11-30-slowread.html">Most Speed-Reading Apps Go Too Fast — So I Built One That Slows Down</a></h2><p class="post-summary">A calm RSVP reading PWA designed for kids, beginner readers, and people with dyslexia (Legasthenie / LRS) — from 1 WPM up to 1000 WPM, plus manual stepping.</p></article>
+<article class="post-card" data-type="update" data-tags="obsidian" data-project="obsidian-move-to-subfolder" hidden><div class="post-meta"><time datetime="2026-10-20">2026-10-20</time><div class="post-badges"><span class="post-type post-type-update">Update</span> <span class="tag">obsidian-move-to-subfolder</span> <span class="badge badge-obsidian">obsidian</span></div></div><h2 class="post-title"><a href="2026-10-20-obsidian-move-plugins.html">Two Tiny Obsidian Plugins That Stopped Me From Manually Filing Notes</a></h2><p class="post-summary">Retrospective note on obsidian-move-to-subfolder and obsididan-move-to-linking-file, two daily-driver filing plugins for Obsidian.</p></article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Written by Helge Kosuch (silidev) · Plain Markdown in Git</span>
+      <nav class="footer-links" aria-label="Blog links">
+        <a href="highlights.xml">RSS Highlights</a>
+        <a href="feed.xml">RSS All</a>
+        <a href="editorial.html">Editorial Guidelines</a>
+        <a href="../">Tools Catalog</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="blog.js"></script>
+</body>
+</html>

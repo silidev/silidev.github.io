@@ -14,4 +14,12 @@
 - **Usage tracker:**
   - `scripts\Track-ToolUsage.ps1` logs active tools on HP18 once per day into `%LOCALAPPDATA%\silidev-usage\usage.json` (never committed; pass `-SyncCatalog` to merge integer `activeDays` into `tools.json`).
   - Scheduled Task `\Silidev-UsageTracker-Daily` (registered via `scripts\Register-UsageTrackerTask.ps1`) runs daily at `18:30`.
-- **Tests:** `pwsh -NoProfile -File .\tests\Test-CatalogAndTracker.ps1`.
+- **Tests:** `pwsh -NoProfile -File .\tests\Test-CatalogAndTracker.ps1` and `python -m unittest tests/test_blog_build.py`.
+- **Blog (`blog/`):**
+  - Source posts live in `blog/posts/YYYY-MM-DD-slug.md`; template in `blog/TEMPLATE.md`.
+  - **Editorial guidelines (permanent, publishable):** `blog/EDITORIAL.md` (rendered to `blog/editorial.html`).
+    - Default view **`Highlights`** (`type: major`) shows only self-contained major posts; **`Updates`** (`type: update`) holds small chronological project changes; **`All`** shows everything. Combinable with topic tags (`antigravity`, `windows`, `dev`, `obsidian`, `web`, `meta`) and search.
+    - Every post opens with **`Why`** (what problem it solves, who benefits, why it exists).
+    - Headlines use light **clickbait / curiosity-gap** phrasing (inspired by AI newsletters the author enjoys: *TLDR*, *AlphaSignal*, *Zvi Mowshowitz*, *The Neuron*, *Digitale Optimisten*); body text stays calm, motivating, and 100% trustworthy with zero bullshit (never leave readers feeling misled).
+  - `WHEN` adding or editing a blog post or `blog/EDITORIAL.md` -> run `python scripts/build-blog.py` (stdlib-only; generates `blog/index.html`, `blog/<slug>.html`, `blog/editorial.html`, `blog/posts.json`, `blog/feed.xml`, `blog/highlights.xml`).
+  - Blog shares `localStorage` key `silidev-theme` and CSS tokens from `styles.css`.

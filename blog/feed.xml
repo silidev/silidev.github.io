@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>silidev Blog — All Posts</title>
+    <link>https://silidev.github.io/blog/feed.xml</link>
+    <description>Why-first notes on tools built by Helge Kosuch (silidev).</description>
+    <item>
+      <title>[Highlight] Why I Built a Blog That Hides Half Its Own Posts by Default</title>
+      <link>https://silidev.github.io/blog/2026-12-20-welcome-to-the-blog.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-20-welcome-to-the-blog.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A Simon Willison-inspired static blog built to protect your attention: Highlights first, small project updates on demand, and zero fluff.</description>
+    </item>
+    <item>
+      <title>[Highlight] Your Windows 10 System Tray Is a Mess — Here Is an Alphabetical Fix</title>
+      <link>https://silidev.github.io/blog/2026-12-20-tray-icons-menu.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-20-tray-icons-menu.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>An alphabetically sorted, searchable Windows 10 system tray popup with real icons and direct click forwarding.</description>
+    </item>
+    <item>
+      <title>[Update] Windows 10 Kept Shuffling My Taskbar — Now a Windhawk Mod Remembers It</title>
+      <link>https://silidev.github.io/blog/2026-12-20-taskbar-app-memory-win10.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-20-taskbar-app-memory-win10.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Published taskbar-app-memory-win10, a Windhawk mod that preserves taskbar button order across restarts on Windows 10.</description>
+    </item>
+    <item>
+      <title>[Highlight] Stop Clicking Three Menus Every Time You Want a Smarter AI Model</title>
+      <link>https://silidev.github.io/blog/2026-12-20-agy-model-switch.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-20-agy-model-switch.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A one-key AutoHotkey v2 switcher for Google Antigravity on Windows that changes both model and thinking effort — plus a live quota badge.</description>
+    </item>
+    <item>
+      <title>[Update] AdminGate: Elevated Commands With an Audit Log Instead of Endless UAC Prompts</title>
+      <link>https://silidev.github.io/blog/2026-12-20-admingate-launch.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-20-admingate-launch.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Initial release of AdminGate, a Windows system tray runner for elevated commands with per-conversation tabs and destructive-command approval.</description>
+    </item>
+    <item>
+      <title>[Highlight] Git Diff Lies About Deletions — This Tool Shows What Actually Vanished</title>
+      <link>https://silidev.github.io/blog/2026-12-19-git-real-deletions.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-19-git-real-deletions.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A CLI tool that filters out cross-file moves, additions, and context so you only see lines that were truly deleted.</description>
+    </item>
+    <item>
+      <title>[Update] A Zero-Token Weekly Check for Rules &amp; MCP Quota Overhead</title>
+      <link>https://silidev.github.io/blog/2026-12-15-agy-rules-quota-monitor.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-15-agy-rules-quota-monitor.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Published agy-rules-quota-monitor to track how much of your Antigravity budget goes to rules, skills, and MCP tool definitions.</description>
+    </item>
+    <item>
+      <title>[Update] repeatReader: One Sentence on Loop Until You Tap Next</title>
+      <link>https://silidev.github.io/blog/2026-12-12-repeatreader.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-12-repeatreader.html</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A mobile-first PWA using the Web Speech API to read one sentence repeatedly until you decide to move on.</description>
+    </item>
+    <item>
+      <title>[Highlight] I Forked a Speech-to-Text App Because Waiting for Long Recordings Broke My Flow</title>
+      <link>https://silidev.github.io/blog/2026-12-12-handy-asr.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-12-handy-asr.html</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A custom Windows fork of Handy speech-to-text adding mid-recording partial send, a live dB level meter, and remote ASR support.</description>
+    </item>
+    <item>
+      <title>[Update] See Your Exact Weekly Quota Delta Right Inside Every Chat Turn</title>
+      <link>https://silidev.github.io/blog/2026-12-04-antigravity-quota-hook.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-04-antigravity-quota-hook.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <description>PostInvocation hook that reports remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.</description>
+    </item>
+    <item>
+      <title>[Highlight] Most Speed-Reading Apps Go Too Fast — So I Built One That Slows Down</title>
+      <link>https://silidev.github.io/blog/2026-11-30-slowread.html</link>
+      <guid>https://silidev.github.io/blog/2026-11-30-slowread.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <description>A calm RSVP reading PWA designed for kids, beginner readers, and people with dyslexia (Legasthenie / LRS) — from 1 WPM up to 1000 WPM, plus manual stepping.</description>
+    </item>
+    <item>
+      <title>[Update] Two Tiny Obsidian Plugins That Stopped Me From Manually Filing Notes</title>
+      <link>https://silidev.github.io/blog/2026-10-20-obsidian-move-plugins.html</link>
+      <guid>https://silidev.github.io/blog/2026-10-20-obsidian-move-plugins.html</guid>
+      <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
+      <description>Retrospective note on obsidian-move-to-subfolder and obsididan-move-to-linking-file, two daily-driver filing plugins for Obsidian.</description>
+    </item>
+  </channel>
+</rss>

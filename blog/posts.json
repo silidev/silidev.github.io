@@ -1,0 +1,174 @@
+[
+  {
+    "slug": "2026-12-20-welcome-to-the-blog",
+    "url": "2026-12-20-welcome-to-the-blog.html",
+    "title": "Why I Built a Blog That Hides Half Its Own Posts by Default",
+    "date": "2026-12-20",
+    "type": "major",
+    "tags": [
+      "meta",
+      "dev"
+    ],
+    "project": "silidev.github.io",
+    "summary": "A Simon Willison-inspired static blog built to protect your attention: Highlights first, small project updates on demand, and zero fluff.",
+    "repo": "https://github.com/silidev/silidev.github.io",
+    "demo": "https://silidev.github.io/blog/"
+  },
+  {
+    "slug": "2026-12-20-tray-icons-menu",
+    "url": "2026-12-20-tray-icons-menu.html",
+    "title": "Your Windows 10 System Tray Is a Mess \u2014 Here Is an Alphabetical Fix",
+    "date": "2026-12-20",
+    "type": "major",
+    "tags": [
+      "windows"
+    ],
+    "project": "TrayIconsMenu",
+    "summary": "An alphabetically sorted, searchable Windows 10 system tray popup with real icons and direct click forwarding.",
+    "repo": "https://github.com/silidev/TrayIconsMenu",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-20-taskbar-app-memory-win10",
+    "url": "2026-12-20-taskbar-app-memory-win10.html",
+    "title": "Windows 10 Kept Shuffling My Taskbar \u2014 Now a Windhawk Mod Remembers It",
+    "date": "2026-12-20",
+    "type": "update",
+    "tags": [
+      "windows"
+    ],
+    "project": "taskbar-app-memory-win10",
+    "summary": "Published taskbar-app-memory-win10, a Windhawk mod that preserves taskbar button order across restarts on Windows 10.",
+    "repo": "https://github.com/silidev/taskbar-app-memory-win10",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-20-agy-model-switch",
+    "url": "2026-12-20-agy-model-switch.html",
+    "title": "Stop Clicking Three Menus Every Time You Want a Smarter AI Model",
+    "date": "2026-12-20",
+    "type": "major",
+    "tags": [
+      "antigravity",
+      "windows"
+    ],
+    "project": "agy-model-switch",
+    "summary": "A one-key AutoHotkey v2 switcher for Google Antigravity on Windows that changes both model and thinking effort \u2014 plus a live quota badge.",
+    "repo": "https://github.com/silidev/agy-model-switch",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-20-admingate-launch",
+    "url": "2026-12-20-admingate-launch.html",
+    "title": "AdminGate: Elevated Commands With an Audit Log Instead of Endless UAC Prompts",
+    "date": "2026-12-20",
+    "type": "update",
+    "tags": [
+      "antigravity",
+      "windows"
+    ],
+    "project": "AdminGate",
+    "summary": "Initial release of AdminGate, a Windows system tray runner for elevated commands with per-conversation tabs and destructive-command approval.",
+    "repo": "https://github.com/silidev/AdminGate",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-19-git-real-deletions",
+    "url": "2026-12-19-git-real-deletions.html",
+    "title": "Git Diff Lies About Deletions \u2014 This Tool Shows What Actually Vanished",
+    "date": "2026-12-19",
+    "type": "major",
+    "tags": [
+      "dev"
+    ],
+    "project": "git-real-deletions",
+    "summary": "A CLI tool that filters out cross-file moves, additions, and context so you only see lines that were truly deleted.",
+    "repo": "https://github.com/silidev/git-real-deletions",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-15-agy-rules-quota-monitor",
+    "url": "2026-12-15-agy-rules-quota-monitor.html",
+    "title": "A Zero-Token Weekly Check for Rules & MCP Quota Overhead",
+    "date": "2026-12-15",
+    "type": "update",
+    "tags": [
+      "antigravity"
+    ],
+    "project": "agy-rules-quota-monitor",
+    "summary": "Published agy-rules-quota-monitor to track how much of your Antigravity budget goes to rules, skills, and MCP tool definitions.",
+    "repo": "https://github.com/silidev/agy-rules-quota-monitor",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-12-repeatreader",
+    "url": "2026-12-12-repeatreader.html",
+    "title": "repeatReader: One Sentence on Loop Until You Tap Next",
+    "date": "2026-12-12",
+    "type": "update",
+    "tags": [
+      "web"
+    ],
+    "project": "repeatReader",
+    "summary": "A mobile-first PWA using the Web Speech API to read one sentence repeatedly until you decide to move on.",
+    "repo": "https://github.com/silidev/repeatReader",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-12-handy-asr",
+    "url": "2026-12-12-handy-asr.html",
+    "title": "I Forked a Speech-to-Text App Because Waiting for Long Recordings Broke My Flow",
+    "date": "2026-12-12",
+    "type": "major",
+    "tags": [
+      "windows",
+      "dev"
+    ],
+    "project": "HandyASR",
+    "summary": "A custom Windows fork of Handy speech-to-text adding mid-recording partial send, a live dB level meter, and remote ASR support.",
+    "repo": "https://github.com/silidev/Handy",
+    "demo": ""
+  },
+  {
+    "slug": "2026-12-04-antigravity-quota-hook",
+    "url": "2026-12-04-antigravity-quota-hook.html",
+    "title": "See Your Exact Weekly Quota Delta Right Inside Every Chat Turn",
+    "date": "2026-12-04",
+    "type": "update",
+    "tags": [
+      "antigravity"
+    ],
+    "project": "antigravity-quota-hook",
+    "summary": "PostInvocation hook that reports remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat.",
+    "repo": "https://github.com/silidev/antigravity-quota-hook",
+    "demo": ""
+  },
+  {
+    "slug": "2026-11-30-slowread",
+    "url": "2026-11-30-slowread.html",
+    "title": "Most Speed-Reading Apps Go Too Fast \u2014 So I Built One That Slows Down",
+    "date": "2026-11-30",
+    "type": "major",
+    "tags": [
+      "web"
+    ],
+    "project": "SlowRead",
+    "summary": "A calm RSVP reading PWA designed for kids, beginner readers, and people with dyslexia (Legasthenie / LRS) \u2014 from 1 WPM up to 1000 WPM, plus manual stepping.",
+    "repo": "https://github.com/silidev/SlowRead",
+    "demo": "https://silidev.github.io/SlowRead/"
+  },
+  {
+    "slug": "2026-10-20-obsidian-move-plugins",
+    "url": "2026-10-20-obsidian-move-plugins.html",
+    "title": "Two Tiny Obsidian Plugins That Stopped Me From Manually Filing Notes",
+    "date": "2026-10-20",
+    "type": "update",
+    "tags": [
+      "obsidian"
+    ],
+    "project": "obsidian-move-to-subfolder",
+    "summary": "Retrospective note on obsidian-move-to-subfolder and obsididan-move-to-linking-file, two daily-driver filing plugins for Obsidian.",
+    "repo": "https://github.com/silidev/obsidian-move-to-subfolder",
+    "demo": ""
+  }
+]
