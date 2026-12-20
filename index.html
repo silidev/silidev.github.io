@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>silidev — Open-Source Tools for Antigravity, Windows, Git &amp; Obsidian</title>
+  <meta name="description" content="Curated open-source tools, plugins, and utilities by Helge Kosuch (silidev) for Google Antigravity, Windows 10, Git, Obsidian, and the web." />
+  <link rel="canonical" href="https://silidev.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://silidev.github.io/" />
+  <meta property="og:title" content="silidev — Open-Source Tools &amp; Plugins" />
+  <meta property="og:description" content="Practical open-source tools for Google Antigravity, Windows 10, Git, Obsidian, and accessible reading PWAs." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@silidev" />
+  <meta name="twitter:creator" content="@silidev" />
+  <meta name="twitter:title" content="silidev — Open-Source Tools &amp; Plugins" />
+  <meta name="twitter:description" content="Practical open-source tools for Google Antigravity, Windows 10, Git, Obsidian, and accessible reading PWAs." />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Helge Kosuch",
+        "alternateName": "silidev",
+        "url": "https://silidev.github.io/",
+        "sameAs": [
+          "https://github.com/silidev",
+          "https://x.com/silidev"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "silidev Open-Source Tools",
+        "url": "https://silidev.github.io/",
+        "numberOfItems": 20
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">silidev.github.io</p>
+        <h1>Open-Source Tools &amp; Plugins</h1>
+        <p class="subtitle">Practical utilities for <strong>Google Antigravity</strong>, <strong>Windows 10</strong>, <strong>Git</strong>, <strong>Obsidian</strong>, and accessible web apps.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="https://github.com/silidev" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-secondary" href="https://x.com/silidev" target="_blank" rel="noopener">@silidev</a>
+        <button id="theme-toggle" class="btn btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filter and search tools">
+      <div class="tabs" role="tablist" aria-label="Tool categories">
+        <button class="tab active" role="tab" aria-selected="true" data-category="all">All</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="antigravity">Antigravity</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="windows">Windows</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="dev">Dev &amp; Git</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="obsidian">Obsidian</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="web">Web Apps</button>
+      </div>
+      <div class="search-wrap">
+        <input id="search-input" type="search" placeholder="Search tools, tags, or keywords..." aria-label="Search tools" />
+      </div>
+    </section>
+
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+    <section id="tools-grid" class="grid" aria-label="Tools catalog"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Built by <a href="https://github.com/silidev" target="_blank" rel="noopener">Helge Kosuch (silidev)</a></span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="https://github.com/silidev/agyTools" target="_blank" rel="noopener">agyTools Index</a>
+        <a href="https://silidev.github.io/SlowRead/" target="_blank" rel="noopener">SlowRead App</a>
+        <a href="https://x.com/silidev" target="_blank" rel="noopener">X (@silidev)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
