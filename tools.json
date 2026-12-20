@@ -59,6 +59,20 @@
     "tags": ["Windows", "Tray", "Notifications"]
   },
   {
+    "name": "AdminGate",
+    "category": "antigravity",
+    "description": "Elevated Windows system tray runner with full audit logging, per-conversation tabs, and destructive-command approval.",
+    "repo": "https://github.com/silidev/AdminGate",
+    "tags": ["Windows", "Elevation", "Audit Log"]
+  },
+  {
+    "name": "agy-rules-quota-monitor",
+    "category": "antigravity",
+    "description": "Weekly zero-token monitor for Google Antigravity rules, skills, and MCP tool quota overhead with BurntToast alerts.",
+    "repo": "https://github.com/silidev/agy-rules-quota-monitor",
+    "tags": ["Quota", "Monitoring", "PowerShell"]
+  },
+  {
     "name": "TrayIconsMenu",
     "category": "windows",
     "description": "Alphabetically sorted, searchable Windows 10 system tray overview with real icons and direct click forwarding.",
@@ -80,6 +94,13 @@
     "description": "Lightweight Python Windows AppBar sidebar on the right screen edge that keeps notifications visible without covering maximized windows.",
     "repo": "https://github.com/silidev/notif-sidebar",
     "tags": ["Python", "AppBar", "Notifications"]
+  },
+  {
+    "name": "IdleAlert",
+    "category": "windows",
+    "description": "Lightweight Windows system tray utility that notifies you when CPU and disk usage stay below configurable thresholds.",
+    "repo": "https://github.com/silidev/IdleAlert",
+    "tags": ["Windows", "System Tray", "Monitoring"]
   },
   {
     "name": "QuickAccessSort",
