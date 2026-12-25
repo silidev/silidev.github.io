@@ -14,6 +14,23 @@
     "usage": "regular"
   },
   {
+    "name": "agent-continue",
+    "category": "antigravity",
+    "description": "One-letter c command runner and unified JSON task queue for AI coding agents on Windows (PowerShell 7).",
+    "repo": "https://github.com/silidev/agent-continue",
+    "tags": [
+      "CLI",
+      "PowerShell",
+      "Task Queue"
+    ],
+    "featured": true,
+    "since": "2026-12-25",
+    "usage": "daily",
+    "activeDays": 1,
+    "screenshot": "screenshots/agent-continue.png",
+    "screenshotAlt": "agent-continue c runner in PowerShell 7 displaying pending queued commands with multi-select prompt"
+  },
+  {
     "name": "agy-model-switch",
     "category": "antigravity",
     "description": "One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation.",

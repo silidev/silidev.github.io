@@ -4,6 +4,7 @@
 
 ## Antigravity
 - **[agyTools](https://github.com/silidev/agyTools)** — Curated index of published open-source tools, hooks, and plugins for Google Antigravity. [Regularly used, since 2026-12-10] (Tags: Index, Antigravity, Plugins)
+- **[agent-continue](https://github.com/silidev/agent-continue)** — One-letter c command runner and unified JSON task queue for AI coding agents on Windows (PowerShell 7). [Daily driver, since 2026-12-25, 1d logged] (Tags: CLI, PowerShell, Task Queue)
 - **[agy-model-switch](https://github.com/silidev/agy-model-switch)** — One-key model and thinking-effort switcher for Google Antigravity on Windows via AutoHotkey v2 and UI Automation. [Daily driver, since 2026-12-20, 1d logged] (Tags: AutoHotkey v2, Windows, UI Automation)
 - **[model-duel](https://github.com/silidev/model-duel)** — Antigravity plugin and MCP app for blind A/B model comparisons with a two-stage quality vs. cost judge. [Occasional, since 2026-11-29] (Tags: MCP App, Evaluation, Benchmark)
 - **[antigravity-quota-hook](https://github.com/silidev/antigravity-quota-hook)** — PostInvocation hook displaying remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat. [Daily driver, since 2026-12-04, 1d logged] (Tags: Hook, Quota, Metrics)
