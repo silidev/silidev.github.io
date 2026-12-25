@@ -36,7 +36,7 @@ Because the new Native Interface renders a native Android UI instead of a WebVie
 - **Configurable compact CSS:** hides the right-side **Toggle keyboard (`X`)** button and sizes icons evenly across the full width (default: `10` icons/row → 30 commands in exactly 3 rows without scrolling).
 - **Backup restore:** revert `app.json` in one tap if needed.
 
-Tested on **Obsidian Mobile 1.16.2 (Android, Samsung Galaxy S24+)** paired with **Commander v0.7.0** (`rowCount: 3`).
+> **Note:** The underlying `app.json` changes and CSS rules were verified on **Obsidian Mobile 1.16.2 (Android, Samsung Galaxy S24+)** with **Commander v0.7.0** (`rowCount: 3`). The packaged plugin itself has not been tested on a device yet — if you try it, feedback or bug reports are very welcome.
 
 ## Install Without Waiting for the Community Store
 
