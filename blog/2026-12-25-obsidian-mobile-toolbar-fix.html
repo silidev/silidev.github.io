@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Obsidian 1.16 Broke My 3-Row Mobile Toolbar — Here&#x27;s the One-Tap Fix — silidev Blog</title>
+  <meta name="description" content="Restore a compact 3-row mobile toolbar after Obsidian 1.16&#x27;s Native Interface update, sync legacy and new command keys, and hide the space-wasting X button." />
+  <link rel="alternate" type="application/rss+xml" title="silidev Blog (Highlights)" href="highlights.xml" />
+  <link rel="alternate" type="application/rss+xml" title="silidev Blog (All posts)" href="feed.xml" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow"><a class="eyebrow-link" href="../">silidev.github.io</a> / blog</p>
+        <h1>Notes &amp; Highlights</h1>
+        <p class="subtitle">Why-first write-ups on tools I build. Lively headlines, calm zero-bullshit reading. Minor updates stay tucked away until you ask for them.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="../" title="Back to tools catalog">Tools</a>
+        <a class="btn btn-primary" href="index.html">Blog</a>
+        <a class="btn" href="editorial.html">Editorial</a>
+        <a class="btn" href="highlights.xml" title="RSS feed: Highlights only">RSS</a>
+        <button id="theme-toggle" class="btn" type="button" title="Toggle light/dark theme">Theme</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <article class="post-full">
+      <div class="post-meta">
+        <time datetime="2026-12-25">2026-12-25</time>
+        <div class="post-badges"><span class="post-type post-type-major">Highlight</span> <span class="tag">obsidian-mobile-toolbar-fix</span> <span class="badge badge-obsidian">obsidian</span></div>
+      </div>
+      <h1 class="post-full-title">Obsidian 1.16 Broke My 3-Row Mobile Toolbar — Here&#x27;s the One-Tap Fix</h1>
+      <p class="post-lead">Restore a compact 3-row mobile toolbar after Obsidian 1.16&#x27;s Native Interface update, sync legacy and new command keys, and hide the space-wasting X button.</p>
+      <div class="post-links"><a class="btn" href="https://github.com/silidev/obsidian-mobile-toolbar-fix" target="_blank" rel="noopener">GitHub Repo</a></div>
+      <div class="post-body">
+        <h2>Why</h2>
+<p>When Obsidian 1.16 rolled out its new <strong>Native Interface</strong> by default on mobile, my carefully built 3-row, 30-command Android toolbar suddenly vanished into a single scrolling row.</p>
+<p>Switching Native Interface off brought the WebView toolbar back, <strong>Commander</strong> could style rows again — and yet 30 commands still overflowed onto 5 cramped rows because Obsidian&#x27;s built-in <strong>Toggle keyboard (<code>X</code>)</strong> button stole an entire column on the right.</p>
+<p>Yes, building a whole Obsidian plugin for a single annoying update sounds slightly overkill. But a plugin is far easier for other affected users to discover, install, and configure than a buried gist or shell script.</p>
+<h2>What Happened Under the Hood</h2>
+<p>Obsidian 1.16 splits mobile toolbar state across three keys in <code>&lt;configDir&gt;/app.json</code>:</p>
+<ul>
+<li><code>mobileNativeInterface</code>: switches between the new native UI (<code>true</code>) and the legacy WebView UI (<code>false</code>).</li>
+<li><code>mobileToolbarCommands</code>: your pre-1.16 command list.</li>
+<li><code>mobileToolbarButtons</code>: the new 1.16 toolbar button list.</li>
+</ul>
+<p>Because the new Native Interface renders a native Android UI instead of a WebView, community plugins like <strong>Commander</strong> cannot apply <code>advancedToolbar.rowCount</code> multi-row styling there.</p>
+<h2>What the Plugin Does</h2>
+<p><strong><a href="https://github.com/silidev/obsidian-mobile-toolbar-fix">Mobile Toolbar Fix</a></strong> fixes both issues safely inside Obsidian:</p>
+<ul>
+<li><strong>One-click legacy restore:</strong> backs up <code>app.json</code> (<code>app.json.mtf-backup.json</code>), sets <code>mobileNativeInterface: false</code>, strips the 4 native-only 1.16 buttons, and mirrors your commands into both <code>mobileToolbarCommands</code> and <code>mobileToolbarButtons</code>.</li>
+<li><strong>Optional native migration:</strong> if you actually prefer Obsidian 1.16&#x27;s single-row Native Interface, one button copies <code>mobileToolbarCommands</code> into <code>mobileToolbarButtons</code> so you don&#x27;t lose your icons.</li>
+<li><strong>Configurable compact CSS:</strong> hides the right-side <strong>Toggle keyboard (<code>X</code>)</strong> button and sizes icons evenly across the full width (default: <code>10</code> icons/row → 30 commands in exactly 3 rows without scrolling).</li>
+<li><strong>Backup restore:</strong> revert <code>app.json</code> in one tap if needed.</li>
+</ul>
+<p>Tested on <strong>Obsidian Mobile 1.16.2 (Android, Samsung Galaxy S24+)</strong> paired with <strong>Commander v0.7.0</strong> (<code>rowCount: 3</code>).</p>
+<h2>Install Without Waiting for the Community Store</h2>
+<p>1. Install <strong>BRAT</strong> from Obsidian Community Plugins. 2. Open <strong>Settings → BRAT → Add Beta plugin</strong> and paste: <code>https://github.com/silidev/obsidian-mobile-toolbar-fix</code> 3. Enable <strong>Mobile Toolbar Fix</strong> under <strong>Settings → Community plugins</strong>.</p>
+<p>Don&#x27;t want another plugin? The <a href="https://github.com/silidev/obsidian-mobile-toolbar-fix#fallback-standalone-css-snippet-no-plugin">README</a> also includes the standalone CSS snippet and a copy-paste AI prompt.</p>
+      </div>
+      <nav class="post-nav" aria-label="Adjacent posts"><a class="btn" href="2026-12-20-welcome-to-the-blog.html">Why I Built a Blog That Hides Half Its Own Posts by Default →</a></nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Written by Helge Kosuch (silidev) · Plain Markdown in Git</span>
+      <nav class="footer-links" aria-label="Blog links">
+        <a href="highlights.xml">RSS Highlights</a>
+        <a href="feed.xml">RSS All</a>
+        <a href="editorial.html">Editorial Guidelines</a>
+        <a href="../">Tools Catalog</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="blog.js"></script>
+</body>
+</html>

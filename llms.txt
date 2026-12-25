@@ -31,6 +31,7 @@
 - **[obsidian-id-from-title](https://github.com/silidev/obsidian-id-from-title)** — Obsidian plugin to generate a URL-friendly camelCase id in YAML frontmatter from the note title. [Occasional, since 2026-12-11, 1d logged] (Tags: Obsidian, Frontmatter, Plugin)
 - **[obsidian-move-to-subfolder](https://github.com/silidev/obsidian-move-to-subfolder)** — Obsidian plugin to move the current note into a newly created subfolder named after the note and open rename. [Daily driver, since 2026-10-20, 1d logged] (Tags: Obsidian, Files, Plugin)
 - **[obsididan-move-to-linking-file](https://github.com/silidev/obsididan-move-to-linking-file)** — Obsidian plugin that moves selected notes to the folder of their linking note when a single backlink exists. [Daily driver, since 2026-10-12, 1d logged] (Tags: Obsidian, Backlinks, Plugin)
+- **[obsidian-mobile-toolbar-fix](https://github.com/silidev/obsidian-mobile-toolbar-fix)** — Obsidian plugin to restore and compact a multi-row mobile toolbar after the 1.16 Native Interface update. [Daily driver, since 2026-12-25, 1d logged] (Tags: Obsidian, Mobile, Plugin)
 
 ## Web Apps
 - **[SlowRead](https://github.com/silidev/SlowRead)** ([Live Demo](https://silidev.github.io/SlowRead/)) — Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping. [Regularly used, since 2026-11-30] (Tags: PWA, Accessibility, Dyslexia)

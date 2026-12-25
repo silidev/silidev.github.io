@@ -5,6 +5,13 @@
     <link>https://silidev.github.io/blog/highlights.xml</link>
     <description>Why-first notes on tools built by Helge Kosuch (silidev).</description>
     <item>
+      <title>[Highlight] Obsidian 1.16 Broke My 3-Row Mobile Toolbar — Here's the One-Tap Fix</title>
+      <link>https://silidev.github.io/blog/2026-12-25-obsidian-mobile-toolbar-fix.html</link>
+      <guid>https://silidev.github.io/blog/2026-12-25-obsidian-mobile-toolbar-fix.html</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Restore a compact 3-row mobile toolbar after Obsidian 1.16's Native Interface update, sync legacy and new command keys, and hide the space-wasting X button.</description>
+    </item>
+    <item>
       <title>[Highlight] Why I Built a Blog That Hides Half Its Own Posts by Default</title>
       <link>https://silidev.github.io/blog/2026-12-20-welcome-to-the-blog.html</link>
       <guid>https://silidev.github.io/blog/2026-12-20-welcome-to-the-blog.html</guid>

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-25-obsidian-mobile-toolbar-fix",
+    "url": "2026-12-25-obsidian-mobile-toolbar-fix.html",
+    "title": "Obsidian 1.16 Broke My 3-Row Mobile Toolbar \u2014 Here's the One-Tap Fix",
+    "date": "2026-12-25",
+    "type": "major",
+    "tags": [
+      "obsidian"
+    ],
+    "project": "obsidian-mobile-toolbar-fix",
+    "summary": "Restore a compact 3-row mobile toolbar after Obsidian 1.16's Native Interface update, sync legacy and new command keys, and hide the space-wasting X button.",
+    "repo": "https://github.com/silidev/obsidian-mobile-toolbar-fix",
+    "demo": ""
+  },
+  {
     "slug": "2026-12-20-welcome-to-the-blog",
     "url": "2026-12-20-welcome-to-the-blog.html",
     "title": "Why I Built a Blog That Hides Half Its Own Posts by Default",

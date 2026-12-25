@@ -311,6 +311,20 @@
     "activeDays": 1
   },
   {
+    "name": "obsidian-mobile-toolbar-fix",
+    "category": "obsidian",
+    "description": "Obsidian plugin to restore and compact a multi-row mobile toolbar after the 1.16 Native Interface update.",
+    "repo": "https://github.com/silidev/obsidian-mobile-toolbar-fix",
+    "tags": [
+      "Obsidian",
+      "Mobile",
+      "Plugin"
+    ],
+    "since": "2026-12-25",
+    "usage": "daily",
+    "activeDays": 1
+  },
+  {
     "name": "SlowRead",
     "category": "web",
     "description": "Calm RSVP reading PWA for kids, beginner readers & dyslexia (Legasthenie / LRS) — 1–1000 WPM and manual stepping.",
